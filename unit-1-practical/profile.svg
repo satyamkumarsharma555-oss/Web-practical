@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240" role="img" aria-labelledby="avatarTitle">
+  <title id="avatarTitle">Profile avatar of Satyam Kumar</title>
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1e3a8a" />
+      <stop offset="100%" stop-color="#0ea5e9" />
+    </linearGradient>
+    <linearGradient id="shirtGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#0f172a" />
+      <stop offset="100%" stop-color="#1e293b" />
+    </linearGradient>
+  </defs>
+
+  <!-- Background Circle -->
+  <circle cx="120" cy="120" r="120" fill="url(#bgGrad)" />
+
+  <!-- Subtle Decorative Rings -->
+  <circle cx="120" cy="120" r="110" fill="none" stroke="rgba(255,255,255,0.15)" stroke-width="2" />
+
+  <!-- Shoulders / Torso -->
+  <path d="M44 220 C48 172, 80 156, 120 156 C160 156, 192 172, 196 220 Z" fill="url(#shirtGrad)" />
+
+  <!-- Shirt Collar -->
+  <polygon points="102,156 120,180 138,156" fill="#f8fafc" />
+
+  <!-- Neck -->
+  <rect x="104" y="132" width="32" height="30" rx="12" fill="#e2a87c" />
+
+  <!-- Head -->
+  <ellipse cx="120" cy="100" rx="40" ry="46" fill="#f1c29b" />
+
+  <!-- Hair -->
+  <path d="M80 94 C78 62, 100 46, 122 46 C148 46, 162 64, 160 94 C156 76, 144 68, 120 68 C96 68, 84 78, 80 94 Z" fill="#0f172a" />
+
+  <!-- Eyes -->
+  <circle cx="105" cy="98" r="4" fill="#0f172a" />
+  <circle cx="135" cy="98" r="4" fill="#0f172a" />
+
+  <!-- Glasses (tech/developer touch) -->
+  <rect x="91" y="88" width="26" height="20" rx="5" fill="none" stroke="#1e293b" stroke-width="2.5" />
+  <rect x="123" y="88" width="26" height="20" rx="5" fill="none" stroke="#1e293b" stroke-width="2.5" />
+  <line x1="117" y1="98" x2="123" y2="98" stroke="#1e293b" stroke-width="2.5" />
+
+  <!-- Smile -->
+  <path d="M107 118 Q120 128 133 118" fill="none" stroke="#9a5b3c" stroke-width="3" stroke-linecap="round" />
+</svg>
