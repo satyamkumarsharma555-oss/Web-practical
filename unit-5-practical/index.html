@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Satyam Kumar | B.Tech CSE Portfolio</title>
+  <meta name="description" content="Personal portfolio of Satyam Kumar — B.Tech CSE student at Rungta International Skills University specializing in Python, HTML, CSS, and JavaScript." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <!-- Subtle Animated Ambient Background -->
+  <div class="ambient-bg" aria-hidden="true">
+    <div class="glow glow-1"></div>
+    <div class="glow glow-2"></div>
+    <div class="grid-overlay"></div>
+  </div>
+
+  <!-- Sticky Responsive Navigation Bar -->
+  <header class="site-header">
+    <div class="container nav-container">
+      <a href="#home" class="brand-name">
+        <span class="brand-dot" aria-hidden="true"></span>
+        <span>Satyam Kumar</span>
+      </a>
+
+      <button class="nav-toggle" id="navToggle" type="button" aria-label="Toggle navigation" aria-expanded="false" aria-controls="navMenu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="nav-menu" id="navMenu" aria-label="Primary Navigation">
+        <ul>
+          <li><a href="#home" class="nav-link active">Home</a></li>
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#skills" class="nav-link">Skills</a></li>
+          <li><a href="#projects" class="nav-link">Projects</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Home / Introduction Section -->
+    <section id="home" class="hero-section">
+      <div class="container hero-grid">
+        <div class="hero-text reveal">
+          <div class="status-pill">
+            <span class="pulse" aria-hidden="true"></span>
+            <span>B.Tech CSE &bull; Rungta International Skills University</span>
+          </div>
+          <h1>Hi, I'm <span class="gradient-text">Satyam Kumar</span></h1>
+          <p class="hero-role">Aspiring Software Engineer &amp; <span id="typedRole" class="typed-text">Web Developer</span></p>
+          <p class="hero-bio">
+            A passionate Computer Science &amp; Engineering undergraduate focused on building clean, responsive web
+            experiences and practical software solutions with Python, HTML, CSS, and JavaScript.
+          </p>
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn-primary">Explore My Projects</a>
+            <a href="#contact" class="btn btn-outline">Get In Touch</a>
+          </div>
+          <div class="hero-highlights">
+            <div>
+              <strong>B.Tech CSE</strong>
+              <span>Undergraduate</span>
+            </div>
+            <div>
+              <strong>4+ Core</strong>
+              <span>Tech Stacks</span>
+            </div>
+            <div>
+              <strong>RISU</strong>
+              <span>Bhilai Campus</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal">
+          <div class="profile-frame">
+            <img src="images/profile.jpg?v=2" alt="Profile avatar of Satyam Kumar, B.Tech CSE student" class="profile-img" />
+            <div class="floating-chip chip-top">Python &bull; JS</div>
+            <div class="floating-chip chip-bottom">Web Development</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Me Section -->
+    <section id="about" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker">About Me</span>
+          <h2>Passionate About Code, Design &amp; Problem Solving</h2>
+          <p>
+            I am currently pursuing my <strong>B.Tech in Computer Science &amp; Engineering</strong> at
+            <strong>Rungta International Skills University</strong>.
+          </p>
+        </div>
+
+        <div class="about-grid">
+          <article class="glass-card about-card reveal">
+            <h3>Academic Foundation</h3>
+            <p>
+              Studying core computer science concepts—algorithms, data structures, and web technologies—while applying
+              them to real-world hands-on university projects.
+            </p>
+          </article>
+
+          <article class="glass-card about-card reveal">
+            <h3>Web Development Focus</h3>
+            <p>
+              I enjoy crafting semantic HTML5 structures, modern CSS Grid/Flexbox layouts, and interactive JavaScript
+              applications with clean user interfaces.
+            </p>
+          </article>
+
+          <article class="glass-card about-card reveal">
+            <h3>Core Interests</h3>
+            <p>
+              Exploring <strong>Web Development, Programming, and Emerging Technology</strong>, contributing to open-source
+              repositories, and continuously sharpening my engineering skills.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker">Technical Stack</span>
+          <h2>Skills &amp; Proficiency</h2>
+          <p>Core languages and web technologies I use to build responsive interfaces and logical programs.</p>
+        </div>
+
+        <div class="skills-grid">
+          <article class="glass-card skill-card reveal" data-level="85">
+            <div class="skill-top">
+              <h3>Python</h3>
+              <span class="skill-percent">85%</span>
+            </div>
+            <p>Problem solving, scripting, data structures, and clean modular programming.</p>
+            <div class="progress-track">
+              <div class="progress-fill" style="width: 85%;"></div>
+            </div>
+          </article>
+
+          <article class="glass-card skill-card reveal" data-level="92">
+            <div class="skill-top">
+              <h3>HTML5</h3>
+              <span class="skill-percent">92%</span>
+            </div>
+            <p>Semantic markup, accessible forms, media embedding, and SEO-friendly structure.</p>
+            <div class="progress-track">
+              <div class="progress-fill" style="width: 92%;"></div>
+            </div>
+          </article>
+
+          <article class="glass-card skill-card reveal" data-level="88">
+            <div class="skill-top">
+              <h3>CSS3</h3>
+              <span class="skill-percent">88%</span>
+            </div>
+            <p>CSS Grid, Flexbox, responsive media queries, keyframe animations, and glassmorphism.</p>
+            <div class="progress-track">
+              <div class="progress-fill" style="width: 88%;"></div>
+            </div>
+          </article>
+
+          <article class="glass-card skill-card reveal" data-level="80">
+            <div class="skill-top">
+              <h3>JavaScript</h3>
+              <span class="skill-percent">80%</span>
+            </div>
+            <p>DOM manipulation, event listeners, form validation, and dynamic UI updates.</p>
+            <div class="progress-track">
+              <div class="progress-fill" style="width: 80%;"></div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker">Featured Work</span>
+          <h2>Projects</h2>
+          <p>A selection of responsive web applications and academic tools I have designed and built.</p>
+        </div>
+
+        <div class="projects-grid">
+          <article class="glass-card project-card reveal">
+            <div class="project-banner banner-1">
+              <span class="project-type">Web Platform</span>
+            </div>
+            <div class="project-body">
+              <h3>RISU TechFest 2026 Website</h3>
+              <p>
+                A semantic HTML5 college festival portal featuring a full-campus backdrop, event gallery, embedded HTML5
+                synth audio player, and a filterable 3-day schedule table.
+              </p>
+              <div class="tech-tags">
+                <span>HTML5</span>
+                <span>CSS3</span>
+                <span>JavaScript</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="glass-card project-card reveal">
+            <div class="project-banner banner-2">
+              <span class="project-type">E-Commerce UI</span>
+            </div>
+            <div class="project-body">
+              <h3>TechStore Product Showcase</h3>
+              <p>
+                A responsive electronics showcase built with CSS Grid, positioned SALE badges, smooth card hover
+                transitions, and mobile/tablet media queries.
+              </p>
+              <div class="tech-tags">
+                <span>HTML5</span>
+                <span>CSS Grid</span>
+                <span>Responsive</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="glass-card project-card reveal">
+            <div class="project-banner banner-3">
+              <span class="project-type">Interactive App</span>
+            </div>
+            <div class="project-body">
+              <h3>Student Marks Calculator</h3>
+              <p>
+                An interactive grade calculator with animated background orbs, real-time input validation (0–100), and
+                dynamic DOM updates without page reloads.
+              </p>
+              <div class="tech-tags">
+                <span>JavaScript</span>
+                <span>DOM</span>
+                <span>CSS Animations</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="glass-card project-card reveal">
+            <div class="project-banner banner-4">
+              <span class="project-type">Python Utility</span>
+            </div>
+            <div class="project-body">
+              <h3>Python Grade &amp; CLI Analyzer</h3>
+              <p>
+                A beginner-friendly Python command-line utility for processing student score sheets, computing class
+                averages, and exporting formatted summaries.
+              </p>
+              <div class="tech-tags">
+                <span>Python</span>
+                <span>CLI</span>
+                <span>File I/O</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker">Connect With Me</span>
+          <h2>Contact Information</h2>
+          <p>Open to internships, coding collaborations, and tech discussions.</p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="glass-card contact-info reveal">
+            <h3>Let's Build Something Together</h3>
+            <p>
+              Whether you have a project idea, want to collaborate on web development, or just want to connect, feel free
+              to reach out.
+            </p>
+            <ul class="contact-list">
+              <li>
+                <strong>University:</strong> Rungta International Skills University (B.Tech CSE)
+              </li>
+              <li>
+                <strong>Email:</strong> <a href="mailto:satyam.kumar@rungta.ac.in">satyam.kumar@rungta.ac.in</a>
+              </li>
+              <li>
+                <strong>Location:</strong> Bhilai, Chhattisgarh, India
+              </li>
+            </ul>
+
+            <div class="social-links" aria-label="Social Media Links">
+              <a href="https://github.com/" target="_blank" rel="noopener noreferrer" class="social-btn">GitHub</a>
+              <a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer" class="social-btn">LinkedIn</a>
+              <a href="mailto:satyam.kumar@rungta.ac.in" class="social-btn">Email Me</a>
+            </div>
+          </div>
+
+          <form class="glass-card contact-form reveal" id="contactForm" novalidate>
+            <div class="form-group">
+              <label for="senderName">Your Name</label>
+              <input type="text" id="senderName" placeholder="Enter your name" required />
+            </div>
+            <div class="form-group">
+              <label for="senderEmail">Your Email</label>
+              <input type="email" id="senderEmail" placeholder="you@example.com" required />
+            </div>
+            <div class="form-group">
+              <label for="senderMessage">Message</label>
+              <textarea id="senderMessage" rows="4" placeholder="Write your message..." required></textarea>
+            </div>
+            <p id="formFeedback" class="form-feedback" aria-live="polite"></p>
+            <button type="submit" class="btn btn-primary full-btn">Send Message</button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-content">
+      <p>&copy; 2026 <strong>Satyam Kumar</strong> &bull; B.Tech CSE, Rungta International Skills University</p>
+      <a href="#home" class="back-to-top">Back to Top &uarr;</a>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
