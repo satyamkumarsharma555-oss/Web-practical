@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TechStore | Modern Electronics &amp; Gadgets Showcase</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Header with Custom Tech Background -->
+  <header class="site-header" id="home">
+    <div class="container">
+      <nav class="navbar" aria-label="Primary Navigation">
+        <a href="#home" class="brand">
+          <span class="brand-icon" aria-hidden="true">&#9889;</span>
+          <span class="brand-name">Tech<span>Store</span></span>
+        </a>
+        <ul class="nav-links">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#products">Products</a></li>
+          <li><a href="#deals">Deals</a></li>
+          <li><a href="#contact">Support</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-hero">
+        <span class="hero-pill">New 2026 Collection</span>
+        <h1>Next-Gen Tech, Built for Everyday Creators</h1>
+        <p>
+          Discover precision-engineered audio gear, wearables, mechanical keyboards, and ultra-fast USB-C accessories
+          curated for performance and style.
+        </p>
+        <a href="#products" class="hero-cta">Shop Featured Gear</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Product Showcase -->
+  <main>
+    <section class="showcase-section" id="products">
+      <div class="container">
+        <div class="section-header" id="deals">
+          <h2>Featured Products</h2>
+          <p>Handpicked flagship gadgets with exclusive seasonal offers and 1-year TechStore warranty.</p>
+        </div>
+
+        <div class="product-grid">
+          <!-- Product Card 1 (With SALE Badge) -->
+          <article class="product-card">
+            <span class="sale-badge">SALE -25%</span>
+            <div class="product-img-wrap">
+              <img
+                src="images/wireless-headphones.jpg"
+                alt="AeroSound Pro matte-black wireless noise-cancelling headphones"
+              />
+            </div>
+            <div class="product-body">
+              <span class="product-category">Audio</span>
+              <h3 class="product-title">AeroSound Pro ANC</h3>
+              <p class="product-desc">
+                Active noise-cancelling wireless headphones with 45-hour battery life and spatial studio sound.
+              </p>
+              <div class="product-footer">
+                <div class="price-group">
+                  <span class="product-price">&#8377;7,499</span>
+                  <span class="old-price">&#8377;9,999</span>
+                </div>
+                <button type="button" class="buy-btn">Buy Now</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Product Card 2 -->
+          <article class="product-card">
+            <div class="product-img-wrap">
+              <img
+                src="images/smartwatch.jpg"
+                alt="PulseX Titanium AMOLED smartwatch with dark sport band"
+              />
+            </div>
+            <div class="product-body">
+              <span class="product-category">Wearables</span>
+              <h3 class="product-title">PulseX Titanium Watch</h3>
+              <p class="product-desc">
+                1.43-inch AMOLED display, dual-band GPS, heart-rate &amp; SpO2 tracking, and 10-day battery.
+              </p>
+              <div class="product-footer">
+                <div class="price-group">
+                  <span class="product-price">&#8377;11,999</span>
+                </div>
+                <button type="button" class="buy-btn">Buy Now</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Product Card 3 (With SALE Badge) -->
+          <article class="product-card">
+            <span class="sale-badge">SALE</span>
+            <div class="product-img-wrap">
+              <img
+                src="images/mechanical-keyboard.jpg"
+                alt="KeyCraft 75% wireless mechanical keyboard with ice-blue backlight"
+              />
+            </div>
+            <div class="product-body">
+              <span class="product-category">Peripherals</span>
+              <h3 class="product-title">KeyCraft 75% Mechanical</h3>
+              <p class="product-desc">
+                Hot-swappable tactile switches, aluminum frame, tri-mode wireless connectivity, and PBT keycaps.
+              </p>
+              <div class="product-footer">
+                <div class="price-group">
+                  <span class="product-price">&#8377;5,499</span>
+                  <span class="old-price">&#8377;6,999</span>
+                </div>
+                <button type="button" class="buy-btn">Buy Now</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Product Card 4 -->
+          <article class="product-card">
+            <div class="product-img-wrap">
+              <img
+                src="images/usb-c-hub.svg"
+                alt="VoltDock brushed aluminum 8-in-1 USB-C hub and portable NVMe SSD"
+              />
+            </div>
+            <div class="product-body">
+              <span class="product-category">Accessories</span>
+              <h3 class="product-title">VoltDock 8-in-1 SSD Hub</h3>
+              <p class="product-desc">
+                4K 60Hz HDMI, 100W Power Delivery, SD/TF reader, and built-in 10Gbps NVMe enclosure in one body.
+              </p>
+              <div class="product-footer">
+                <div class="price-group">
+                  <span class="product-price">&#8377;3,999</span>
+                </div>
+                <button type="button" class="buy-btn">Buy Now</button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer" id="contact">
+    <div class="container footer-inner">
+      <p>&copy; 2026 <strong>TechStore</strong>. All rights reserved.</p>
+      <p class="footer-note">Free Express Delivery &bull; 7-Day Easy Returns &bull; support@techstore.in</p>
+    </div>
+  </footer>
+</body>
+</html>
